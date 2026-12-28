@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.local
+
+# Personal exam materials & PDFs (NEVER upload to GitHub)
+资料/
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.baiduyun.p.downloading
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

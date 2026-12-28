@@ -1,0 +1,19 @@
+{
+  "name": "湘考智学 - 省考全栈复习助手",
+  "short_name": "湘考智学",
+  "description": "面向湖南省考与全国省考联考的行测、申论及财经专业加试（经济学/财政/金融/会计/审计）全栈学习与刷题 PWA 应用",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

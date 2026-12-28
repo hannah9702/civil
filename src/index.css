@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  /* Custom sleek scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.45);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.7);
+  }
+}
+
+.essay-grid-textarea {
+  background-image: linear-gradient(to bottom, transparent 31px, rgba(148, 163, 184, 0.22) 31px);
+  background-size: 100% 32px;
+  line-height: 32px;
+}
+
+.dark .essay-grid-textarea {
+  background-image: linear-gradient(to bottom, transparent 31px, rgba(71, 85, 105, 0.35) 31px);
+}
+
+.card-flip-perspective {
+  perspective: 1200px;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
