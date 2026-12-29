@@ -10,6 +10,8 @@ import { EXTRA_XINGCE_QUESTIONS } from './questionsXingceExtra';
 import { FENBI_WRONG_QUESTIONS } from './questionsFenbiWrong';
 import { BUILTIN_FLASHCARDS as CORE_FLASHCARDS } from './flashcards';
 import { EXPANDED_FLASHCARDS } from './flashcardsExpanded';
+import { SHENLUN_TIPS_FLASHCARDS } from './flashcardsShenlunTips';
+import { XINGCE_PRO_TIPS_FLASHCARDS } from './flashcardsXingceProTips';
 import { SUBJECTIVE_TASKS as CORE_SUBJECTIVE_TASKS } from './subjectiveTasks';
 import { REAL_SHENLUN_TASKS } from './subjectiveRealShenlun';
 import { HUNAN_REAL_SHENLUN_TASKS } from './subjectiveHunanReal';
@@ -35,6 +37,8 @@ export const BUILTIN_QUESTIONS: Question[] = [
 export const BUILTIN_FLASHCARDS: Flashcard[] = [
   ...CORE_FLASHCARDS,
   ...EXPANDED_FLASHCARDS,
+  ...SHENLUN_TIPS_FLASHCARDS,
+  ...XINGCE_PRO_TIPS_FLASHCARDS,
 ];
 
 export const SUBJECTIVE_TASKS: SubjectiveTask[] = [
